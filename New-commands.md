@@ -1,0 +1,8 @@
+- `%` - show debug information.
+- `=` - Set current value to pointer value.
+- `&` - Set current pointer to current value.
+- `\` - Set current value to 0
+- `/` - Set current value to 255
+- `$` - Set current pointer to 0
+- `'` - Print current value
+- `n` - Print newline
